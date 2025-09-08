@@ -1,0 +1,9 @@
+# Excel temp/lock files
+~$*.xls*
+*.tmp
+*.bak
+*.lock
+
+# OS cruft
+.DS_Store
+Thumbs.db
